@@ -1,0 +1,35 @@
+.footballClubs{
+    border: 2px solid black;
+    width: 250px;
+    padding: 5px;
+    list-style-position: inside;
+}
+.footballClubs li {
+    padding: 3px 3px 3px 34px;
+    margin-bottom: 5px;
+}
+
+.footballClubs li:last-child {
+    margin-bottom: 0;
+}
+
+.footballClubs [lang="de"] {
+    background: rgba(255, 203, 203, 0.75) url('images/de.png') no-repeat 5px center;
+}
+.footballClubs [lang="es"]  {
+    background: rgba(0, 0, 255, 0.50) url('images/es.png') no-repeat 5px center;
+}
+.footballClubs [lang="en-GB"]  {
+    background: rgba(26, 255, 0, 0.75) url('images/en-GB.png') no-repeat 5px center;
+}
+
+.footballClubs a {
+    color: black;
+    text-decoration: none;
+}
+
+.footballClubs li:hover a {
+    text-decoration: underline;
+    text-transform: uppercase;
+    color: red;
+}
